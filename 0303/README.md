@@ -4,4 +4,6 @@
 |:---:|:---:
 `Thu Oct 16 00:00:33 CST 2025` | -
 
-* `lrcat`、`lrdata`
+
+* `Lightroom Catalog.lrcat` 文件
+* `Lightroom Catalog Previews.lrdata` 文件夹
